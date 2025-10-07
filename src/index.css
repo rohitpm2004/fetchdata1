@@ -1,0 +1,45 @@
+body{
+  inline-size: 100%;
+  block-size: auto;
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+#root{
+  inline-size: 100%;
+  block-size: auto;
+}
+.container{
+  inline-size: 100%;
+  block-size: auto;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+img{
+  width: 100px;
+  border-radius: 50px;
+}
+.user{
+  inline-size: 300px;
+  block-size: 300px;
+  margin: 20px;
+  background-color: beige;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 1px 3px 3px 5px ;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+h2{
+  font-size: 2rem;
+}
+a{
+  text-decoration: none;
+  font-size: 2rem;
+}
+.user:hover{
+  transform: translateY(-10px) scale(1.02);
+}
